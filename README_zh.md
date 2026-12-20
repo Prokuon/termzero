@@ -36,7 +36,7 @@ TermZero 是整个系统的基础屏幕模块. 它通过 2x7P 排针与 Cardpute
 
 ### Teensy Expansion
 
-Teensy Expansion 是面向 Teensy 4.1 的计算扩展模块. 它通过 Pogo Pin 与 TermZero 连接: CardputerZero 运行 m8c 客户端, Teensy 4.1 运行 M8 Headless
+Teensy Expansion 是面向 Teensy 4.1 的计算扩展模块. 它通过 Pogo Pin 与 TermZero 连接: CardputerZero 运行 [M8CZ](https://github.com/Prokuon/m8c-cardputerzero), Teensy 4.1 运行 M8 Headless
 
 ![](assets/20261220140406_168_232.jpg)
 
@@ -61,6 +61,11 @@ Battery Pack 是供电扩展模块. 它通过 Pogo Pin 与 TermZero 连接, 内�
 ![](assets/20261220140425_177_232.jpg)
 
 ![](assets/20261220140427_178_232.jpg)
+
+## Software
+
+- [M8CZ](https://github.com/Prokuon/m8c-cardputerzero) 是 CardputerZero 上配合 Teensy Expansion 运行 M8 Headless 的客户端
+- [TermZero Display Mirror](https://github.com/Prokuon/termzero-display-mirror) 是常驻用户服务, 将 CardputerZero 画面镜像到 TermZero 屏幕. 启动 M8CZ 时自动暂停, 退出后恢复
 
 ## Assembly
 

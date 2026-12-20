@@ -36,7 +36,7 @@ Pinout
 
 ### Teensy Expansion
 
-Teensy Expansion is a compute expansion module for Teensy 4.1. It connects to TermZero through the Pogo Pin interface: CardputerZero runs the m8c client, Teensy 4.1 runs M8 Headless
+Teensy Expansion is a compute expansion module for Teensy 4.1. It connects to TermZero through the Pogo Pin interface: CardputerZero runs [M8CZ](https://github.com/Prokuon/m8c-cardputerzero), Teensy 4.1 runs M8 Headless
 
 ![](assets/20261220140406_168_232.jpg)
 
@@ -61,6 +61,11 @@ Battery Pack is a power expansion module. It connects to TermZero through the Po
 ![](assets/20261220140425_177_232.jpg)
 
 ![](assets/20261220140427_178_232.jpg)
+
+## Software
+
+- [M8CZ](https://github.com/Prokuon/m8c-cardputerzero) is the CardputerZero client for M8 Headless on Teensy Expansion
+- [TermZero Display Mirror](https://github.com/Prokuon/termzero-display-mirror) is a persistent user service that mirrors the CardputerZero display to the TermZero screen. It pauses automatically while M8CZ is running and resumes after exit
 
 ## Assembly
 
