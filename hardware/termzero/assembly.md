@@ -53,7 +53,7 @@ Pogo Pin reference image
 
 ## Assembly Instructions
 
-Connect the display to the PCB with thin wires as shown. Keep the wire length within 10 cm; wires that are too long may cause unstable SPI communication. After soldering, wrap the wire harness with insulating tape.
+Connect the display to the PCB with wires no thicker than 0.8 mm as shown. Keep the wire length within 10 cm; wires that are too long may cause unstable SPI communication. After soldering, wrap the wire harness with insulating tape.
 
 ![](./assets/2026-12-20_08-52-11.jpg)
 
